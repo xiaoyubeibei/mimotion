@@ -1,8 +1,9 @@
 name: 刷步数
 
 on:
-  schedule:
-    - cron: '49 10,12,14 * * *'
+  # 定时已迁移至 N1 青龙面板，GitHub 仅保留手动触发
+  # schedule:
+  #   - cron: '49 10,12,14 * * *'
   workflow_dispatch:
 
 jobs:
